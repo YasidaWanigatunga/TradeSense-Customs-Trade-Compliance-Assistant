@@ -1,4 +1,3 @@
-# TradeSense-Customs-Trade-Compliance-Assistant
 # TradeSense — Customs & Trade Compliance Assistant
 
 A production-grade RAG platform that answers customs classification and duty
